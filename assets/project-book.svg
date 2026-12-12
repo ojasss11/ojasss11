@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175" fill="none">
+  <defs>
+    <linearGradient id="bBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="10" width="406" height="158" rx="14" fill="#030712"/>
+  <rect x="2" y="4" width="406" height="158" rx="14" fill="#0D1526" stroke="url(#bBorder)" stroke-width="1.5"/>
+
+  <!-- Floating 3D Isometric Cube Icon -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-3; 0,1; 0,-3" dur="3.6s" repeatCount="indefinite"/>
+    <polygon points="36,24 52,33 36,42 20,33" fill="#22D3EE"/>
+    <polygon points="20,33 36,42 36,59 20,50" fill="#7C3AED"/>
+    <polygon points="52,33 36,42 36,59 52,50" fill="#0E7490"/>
+  </g>
+
+  <text x="66" y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#22D3EE">
+    Cross-Platform-Book-Review
+  </text>
+  <rect x="330" y="25" width="60" height="20" rx="10" fill="#1E293B" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="360" y="38.5" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#22D3EE">
+    PUBLIC
+  </text>
+
+  <text x="22" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#CBD5E1">
+    Cross-platform mobile book review app built
+  </text>
+  <text x="22" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">
+    with React Native, Expo &amp; JavaScript.
+  </text>
+
+  <rect x="22" y="118" width="96" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="70" y="134" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#61DAFB">
+    React Native
+  </text>
+
+  <rect x="125" y="118" width="54" height="24" rx="6" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <text x="152" y="134" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#DDD6FE">
+    Expo
+  </text>
+
+  <rect x="186" y="118" width="84" height="24" rx="6" fill="#422006" stroke="#FACC15" stroke-opacity="0.5"/>
+  <text x="228" y="134" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FDE047">
+    JavaScript
+  </text>
+
+  <rect x="284" y="118" width="106" height="24" rx="6" fill="#8B5CF6"/>
+  <text x="337" y="134" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="800" fill="#FFFFFF">
+    VIEW REPO →
+  </text>
+</svg>
