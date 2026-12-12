@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 165" width="850" height="165" fill="none">
+  <defs>
+    <linearGradient id="p1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pillar 1: Full-Stack Engineering -->
+  <rect x="8" y="14" width="268" height="142" rx="14" fill="#030712"/>
+  <rect x="3" y="8" width="268" height="142" rx="14" fill="#0F172A" stroke="url(#p1)" stroke-width="1.4"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.5s" repeatCount="indefinite"/>
+    <polygon points="137,24 157,35 137,46 117,35" fill="#6366F1"/>
+    <polygon points="117,35 137,46 137,66 117,55" fill="#4338CA"/>
+    <polygon points="157,35 137,46 137,66 157,55" fill="#312E81"/>
+  </g>
+  <text x="137" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">
+    Full-Stack &amp; Mobile
+  </text>
+  <text x="137" y="114" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">
+    Next.js • React • Node.js
+  </text>
+  <text x="137" y="132" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#818CF8">
+    TypeScript • React Native
+  </text>
+
+  <!-- Pillar 2: 3D Web & Shaders -->
+  <rect x="294" y="14" width="268" height="142" rx="14" fill="#030712"/>
+  <rect x="289" y="8" width="268" height="142" rx="14" fill="#0F172A" stroke="url(#p2)" stroke-width="1.4"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4; 0,2; 0,-4" dur="3.8s" repeatCount="indefinite"/>
+    <polygon points="423,24 443,35 423,46 403,35" fill="#22D3EE"/>
+    <polygon points="403,35 423,46 423,66 403,55" fill="#0284C7"/>
+    <polygon points="443,35 423,46 423,66 443,55" fill="#0E7490"/>
+  </g>
+  <text x="423" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">
+    3D Web &amp; Shaders
+  </text>
+  <text x="423" y="114" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">
+    Three.js • WebGL • GLSL
+  </text>
+  <text x="423" y="132" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#22D3EE">
+    Immersive 3D Experiences
+  </text>
+
+  <!-- Pillar 3: AI & Data Science -->
+  <rect x="580" y="14" width="268" height="142" rx="14" fill="#030712"/>
+  <rect x="575" y="8" width="268" height="142" rx="14" fill="#0F172A" stroke="url(#p3)" stroke-width="1.4"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,2; 0,-4; 0,2" dur="4s" repeatCount="indefinite"/>
+    <polygon points="709,24 729,35 709,46 689,35" fill="#C084FC"/>
+    <polygon points="689,35 709,46 709,66 689,55" fill="#7E22CE"/>
+    <polygon points="729,35 709,46 709,66 729,55" fill="#581C87"/>
+  </g>
+  <text x="709" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">
+    AI &amp; Data Science
+  </text>
+  <text x="709" y="114" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">
+    Python • PyTorch • TensorFlow
+  </text>
+  <text x="709" y="132" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#C084FC">
+    Scikit-Learn • Jupyter ML
+  </text>
+</svg>
