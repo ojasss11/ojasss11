@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 280" width="850" height="280" fill="none">
+  <defs>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="aboutStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="holoGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="846" height="276" rx="16" fill="url(#aboutBg)" stroke="url(#aboutStroke)" stroke-width="1.4"/>
+
+  <!-- Left 5 Elevated 3D Info Bars (No double bullets, crisp alignment) -->
+  <!-- Card 1 -->
+  <rect x="26" y="24" width="494" height="40" rx="9" fill="#030712"/>
+  <rect x="23" y="21" width="494" height="40" rx="9" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="23" y="21" width="5" height="40" rx="2.5" fill="#6366F1"/>
+  <text x="42" y="45" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#E2E8F0">
+    <tspan font-weight="700" fill="#818CF8">M.Tech AI &amp; Data Science</tspan><tspan fill="#94A3B8">  •  Parul University, Vadodara</tspan>
+  </text>
+
+  <!-- Card 2 -->
+  <rect x="26" y="74" width="494" height="40" rx="9" fill="#030712"/>
+  <rect x="23" y="71" width="494" height="40" rx="9" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="23" y="71" width="5" height="40" rx="2.5" fill="#22D3EE"/>
+  <text x="42" y="95" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#E2E8F0">
+    <tspan font-weight="700" fill="#22D3EE">Currently Learning</tspan><tspan fill="#94A3B8">  •  Data Science, AI &amp; Machine Learning</tspan>
+  </text>
+
+  <!-- Card 3 -->
+  <rect x="26" y="124" width="494" height="40" rx="9" fill="#030712"/>
+  <rect x="23" y="121" width="494" height="40" rx="9" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="23" y="121" width="5" height="40" rx="2.5" fill="#38BDF8"/>
+  <text x="42" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#E2E8F0">
+    <tspan font-weight="700" fill="#38BDF8">Building</tspan><tspan fill="#94A3B8">  •  AI-Powered Web &amp; Mobile Applications</tspan>
+  </text>
+
+  <!-- Card 4 -->
+  <rect x="26" y="174" width="494" height="40" rx="9" fill="#030712"/>
+  <rect x="23" y="171" width="494" height="40" rx="9" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="23" y="171" width="5" height="40" rx="2.5" fill="#8B5CF6"/>
+  <text x="42" y="195" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#E2E8F0">
+    <tspan font-weight="700" fill="#A78BFA">Full-Stack &amp; 3D Web</tspan><tspan fill="#94A3B8">  •  Next.js, React, Node.js, Three.js, GLSL</tspan>
+  </text>
+
+  <!-- Card 5 -->
+  <rect x="26" y="224" width="494" height="40" rx="9" fill="#030712"/>
+  <rect x="23" y="221" width="494" height="40" rx="9" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+  <rect x="23" y="221" width="5" height="40" rx="2.5" fill="#10B981"/>
+  <text x="42" y="245" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#E2E8F0">
+    <tspan font-weight="700" fill="#34D399">Core CS</tspan><tspan fill="#94A3B8">  •  C++ &amp; Data Structures &amp; Algorithms</tspan>
+  </text>
+
+  <!-- Right Side: 3D Holographic Projection Stage -->
+  <circle cx="685" cy="130" r="110" fill="url(#holoGlow)"/>
+
+  <!-- 3D Pedestal Base Rings -->
+  <ellipse cx="685" cy="218" rx="95" ry="18" stroke="#38BDF8" stroke-width="1.5" opacity="0.45"/>
+  <ellipse cx="685" cy="218" rx="68" ry="12" stroke="#6366F1" stroke-width="1.5" opacity="0.65"/>
+  <ellipse cx="685" cy="218" rx="36" ry="6" fill="#22D3EE" fill-opacity="0.25">
+    <animate attributeName="rx" values="30;42;30" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Tilted 3D Orbital Rings -->
+  <g transform="rotate(-24 685 128)">
+    <ellipse cx="685" cy="128" rx="102" ry="30" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.55"/>
+    <circle cx="787" cy="128" r="4.5" fill="#22D3EE">
+      <animateTransform attributeName="transform" type="rotate" from="0 685 128" to="360 685 128" dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="rotate(24 685 128)">
+    <ellipse cx="685" cy="128" rx="102" ry="30" stroke="#818CF8" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.55"/>
+    <circle cx="583" cy="128" r="4.5" fill="#A78BFA">
+      <animateTransform attributeName="transform" type="rotate" from="360 685 128" to="0 685 128" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Levitating Central 3D Isometric Cube + Outer Wireframe -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-8; 0,8; 0,-8" dur="4s" repeatCount="indefinite"/>
+    <!-- Outer 3D Wireframe Cube -->
+    <polygon points="685,62 742,95 742,161 685,194 628,161 628,95" stroke="#38BDF8" stroke-width="1.4" opacity="0.55"/>
+    <line x1="685" y1="62" x2="685" y2="128" stroke="#38BDF8" stroke-width="1" opacity="0.4"/>
+    <line x1="628" y1="161" x2="685" y2="128" stroke="#38BDF8" stroke-width="1" opacity="0.4"/>
+    <line x1="742" y1="161" x2="685" y2="128" stroke="#38BDF8" stroke-width="1" opacity="0.4"/>
+    <!-- Inner Solid Shaded 3D Isometric Core Cube -->
+    <polygon points="685,84 723,106 685,128 647,106" fill="#38BDF8" fill-opacity="0.92"/>
+    <polygon points="647,106 685,128 685,172 647,150" fill="#4F46E5" fill-opacity="0.9"/>
+    <polygon points="723,106 685,128 685,172 723,150" fill="#0E7490" fill-opacity="0.92"/>
+    <polygon points="685,84 723,106 723,150 685,172 647,150 647,106" stroke="#E0F2FE" stroke-width="1.2" opacity="0.8"/>
+  </g>
+
+  <!-- Hologram Status Label -->
+  <circle cx="628" cy="252" r="4" fill="#10B981">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="638" y="256" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#34D399">
+    ACTIVE • AI &amp; 3D LAB
+  </text>
+</svg>
