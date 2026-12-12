@@ -23,7 +23,7 @@
 <!-- Neon Gradient Divider -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" width="100%" />
 
-## 👨‍💻 About Me
+## 👨💻 About Me
 
 - 🎓 Pursuing **M.Tech in Artificial Intelligence & Data Science** at **Parul University, Vadodara**
 - 🌱 **Currently learning Data Science, Artificial Intelligence & Machine Learning**
@@ -88,10 +88,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,100:4F46E5&height=2" width="100%" />
 
-## 📊 GitHub Analytics & Trophies
+## 📊 GitHub Analytics & Activity
 
+<!-- Animated Contribution Snake -->
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ojasss11&theme=tokyonight&no-bg=true&no-frame=true&column=6&margin-w=10" alt="GitHub Trophies" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ojasss11/ojasss11/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ojasss11/ojasss11/output/github-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/ojasss11/ojasss11/output/github-snake-dark.svg" />
+  </picture>
 </div>
 
 <br/>
@@ -110,7 +115,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ojasss11&bg_color=0D1117&color=38BDF8&line=6366F1&point=22D3EE&area_color=4F46E5&area=true&hide_border=false&border_color=1F2937&custom_title=Contribution%20Activity%20Graph" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ojasss11&bg_color=0D1117&color=38BDF8&line=6366F1&point=22D3EE&area_color=4F46E5&area=true&hide_border=false&border_color=1F2937&custom_title=Contribution%20Activity%20Graph" width="100%" alt="Activity Graph" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4F46E5,100:06B6D4&height=2" width="100%" />
