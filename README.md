@@ -93,7 +93,7 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ojasss11&show_icons=true&theme=tokyonight&hide_border=false&border_color=1F2937&bg_color=0D1117&title_color=38BDF8&icon_color=6366F1" height="170" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=ojasss11&theme=tokyonight&hide_border=false&border=1F2937&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" height="170" alt="GitHub Streak" />
+  <img src="./assets/streak.svg" height="170" alt="GitHub Streak" />
 </div>
 
 <br/>
